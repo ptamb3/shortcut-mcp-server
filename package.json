@@ -1,0 +1,30 @@
+{
+  "name": "shortcut-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Shortcut API",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "dev": "node --loader ts-node/esm src/index.ts",
+    "check": "tsc --noEmit",
+    "client": "node dist/client.js"
+  },
+  "keywords": [
+    "mcp",
+    "shortcut",
+    "api"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.5",
+    "dotenv": "^16.4.7",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.7.2"
+  }
+}
