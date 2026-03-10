@@ -14,7 +14,9 @@
   "keywords": [
     "mcp",
     "shortcut",
-    "api"
+    "api",
+    "model-context-protocol",
+    "project-management"
   ],
   "license": "MIT",
   "dependencies": {
